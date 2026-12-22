@@ -1,9 +1,17 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/svg-chart` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles, and versions follow
 [Semantic Versioning](https://semver.org/).
+
+## 0.1.2-alpha - 2026-12-22
+
+### Changed
+
+- Requires `phil/svg-sanitizer` 0.2, the minor version published on 2026-12-18, and no earlier one.
 
 ## 0.1.1-alpha - 2026-11-15
 
